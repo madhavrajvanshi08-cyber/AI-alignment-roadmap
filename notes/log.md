@@ -1,4 +1,4 @@
-##FRI Dec 4
+## FRI Dec 4
 - Hours:3
 - Built:Basics foundation of micrograd(value object and graph visualisation)
 - Broke:NA
