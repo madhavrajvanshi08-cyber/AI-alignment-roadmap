@@ -1,3 +1,10 @@
+##FRI Dec 4
+- Hours:3
+- Built:Basics foundation of micrograd(value object and graph visualisation)
+- Broke:NA
+- Learned:brushed up python(learned new libraries numpy,pandas,matplotlib)
+- still unclear:how graphing works
+- Tomorrow:finish Andrew Karpathy neural nets zero to hero(lecture-1)+lecture2 of Stanford cs229 
 ## THU Dec 3
 - Hours:4
 - Built:Git repository
