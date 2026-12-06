@@ -1,3 +1,10 @@
+## SUN Dec 6
+- Hours: 4
+- Built: micrograd done, made neuron class and basic of Multi layer perceptron
+- Broke: couldn't implement the python very well 
+- Learned: Basics of ML(linear regression)
+- Still unclear: How PyTorch was used 
+- Tomorrow: Finish lecture-1 micrograd(full recreation form scratch using memory),lecture 3 cs229(Locally Weighted & Logistic Regression)
 ## FRI Dec 4
 - Hours:3
 - Built:Basics foundation of micrograd(value object and graph visualisation)
